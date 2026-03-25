@@ -1,0 +1,98 @@
+@use '../../utils/variables' as vars;
+@use '../../utils/mixins' as mix;
+
+.intro {
+  background: transparent;
+  padding: 5rem 2rem;
+   padding-top: 8rem;
+  color: vars.$color-text;
+
+  /* layout */
+  &__wrapper {
+    @include mix.flex-center;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+
+/* Intro Image */
+&__img {
+  width: 200px;           // حجم ثابت
+  height: 200px;          // نفس الارتفاع
+  border-radius: 50%;     // دائرة
+  object-fit: cover;      // يملأ الدائرة بدون تشويه
+  display: block;
+  margin: 0 auto;
+}
+
+/* Intro Content */
+&__content {
+  flex: 1 1 300px;
+  text-align: center;
+  display: flex;
+   flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+
+  @media (max-width: 768px) {
+    text-align: center;
+    flex-direction:column;
+  }
+}
+
+  /* title */
+  &__title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: vars.$color-text;
+  }
+
+  /* text */
+  &__text {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: vars.$color-text;
+  }
+
+  /* buttons container */
+  &__buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+
+    @media (max-width: 768px) {
+      justify-content: center;
+    }
+  }
+
+  /* buttons */
+  .btn {
+    padding: 0.8rem 2rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    @include mix.transition;
+
+    &--primary {
+       background-color: vars.$color-text;
+      color: vars.$color-primary;
+
+      &:hover {
+        background-color: vars.$color-primary;
+        color:vars.$color-text;
+      }
+    }
+
+    &--secondary {
+      background-color: transparent;
+      border: 2px solid vars.$color-text;
+      color: vars.$color-text;
+
+      &:hover {
+        background-color: vars.$color-primary;
+        color: vars.$color-text;
+      }
+    }
+  }
+}

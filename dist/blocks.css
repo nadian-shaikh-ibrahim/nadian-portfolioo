@@ -1,0 +1,232 @@
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #360b3d;
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+}
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  transition: all 0.3s ease-in-out;
+}
+.header__logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f5f0e6;
+}
+.header__links {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+  .header__links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+.header__links a {
+  text-decoration: none;
+  color: #f5f0e6;
+}
+.header__links a:hover {
+  color: #d6c1e2;
+}
+.header--small .header__nav {
+  padding: 0.5rem 2rem;
+}
+.header--small {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.intro {
+  background: transparent;
+  padding: 5rem 2rem;
+  padding-top: 8rem;
+  color: #f5f0e6;
+  /* layout */
+}
+.intro__wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+.intro {
+  /* Intro Image */
+}
+.intro__img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+.intro {
+  /* Intro Content */
+}
+.intro__content {
+  flex: 1 1 300px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+  .intro__content {
+    text-align: center;
+    flex-direction: column;
+  }
+}
+.intro {
+  /* title */
+}
+.intro__title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #f5f0e6;
+}
+.intro {
+  /* text */
+}
+.intro__text {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #f5f0e6;
+}
+.intro {
+  /* buttons container */
+}
+.intro__buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+  .intro__buttons {
+    justify-content: center;
+  }
+}
+.intro {
+  /* buttons */
+}
+.intro .btn {
+  padding: 0.8rem 2rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.intro .btn--primary {
+  background-color: #f5f0e6;
+  color: #360b3d;
+}
+.intro .btn--primary:hover {
+  background-color: #360b3d;
+  color: #f5f0e6;
+}
+.intro .btn--secondary {
+  background-color: transparent;
+  border: 2px solid #f5f0e6;
+  color: #f5f0e6;
+}
+.intro .btn--secondary:hover {
+  background-color: #360b3d;
+  color: #f5f0e6;
+}
+
+.projects {
+  padding: 5rem 2rem;
+  background-color: transparent;
+}
+.projects h2 {
+  text-align: center;
+  color: #f5f0e6;
+  margin-bottom: 3rem;
+}
+.projects .project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+.projects .project-list .project-item {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(66, 5, 91, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+.projects .project-list .project-item:hover {
+  transform: translateY(-5px);
+}
+.projects .project-list .project-item img {
+  width: 100%;
+  border-radius: 11px;
+  margin-bottom: 1rem;
+}
+.projects .project-list .project-item h3 {
+  color: #360b3d;
+  margin-bottom: 0.5rem;
+}
+.projects .project-list .project-item p {
+  font-size: 1rem;
+  color: #f5f0e6;
+}
+
+.btn {
+  padding: 0.7rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+  display: inline-block;
+}
+.btn--primary {
+  background-color: white;
+  color: black;
+}
+.btn--primary:hover {
+  background-color: black;
+  color: white;
+}
+.btn--secondary {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+}
+.btn--secondary:hover {
+  background-color: white;
+  color: black;
+}
+
+.footer {
+  background-color: rgba(37, 2, 58, 0.2);
+  color: #f5f0e6;
+  text-align: center;
+  padding: 2rem 0;
+}
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+.footer a {
+  color: #f5f0e6;
+  margin: 0 0.5rem;
+  transition: all 0.3s ease-in-out;
+}
+.footer a:hover {
+  color: #d6c1e2;
+}

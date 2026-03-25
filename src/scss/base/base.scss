@@ -1,0 +1,46 @@
+@use './resets';
+@use '../utils/variables' as vars;
+// ===== RESET =====
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// ===== BODY =====
+body {
+  font-family: vars.$font-primary;
+background: linear-gradient( to right,vars.$color-primary,vars.$color-secondary);
+color: vars.$color-text; 
+  line-height: 1.6;
+}
+
+// ===== HEADINGS =====
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+color: vars.$color-primary;}
+
+// ===== LINKS =====
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+
+}
+
+// ===== IMAGES =====
+img {
+  max-width: 100%;
+  display: block;
+}
+
+// ===== UTILITY CLASSES  =====
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+ul {
+  list-style: none;
+}

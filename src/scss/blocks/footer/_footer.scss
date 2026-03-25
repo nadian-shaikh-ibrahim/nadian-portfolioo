@@ -1,0 +1,24 @@
+@use '../../utils/mixins' as mix;
+@use '../../utils/variables' as vars;
+
+.footer {
+  background-color:  rgba(37, 2, 58, 0.2); // شفاف غامق;
+  color: vars.$color-text;
+  text-align: center;
+  padding: 2rem 0;
+
+  p {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+
+  a {
+    color: vars.$color-text;
+    margin: 0 0.5rem;
+    @include mix.transition();
+
+    &:hover {
+      color: vars.$color-secondary;
+    }
+  }
+}

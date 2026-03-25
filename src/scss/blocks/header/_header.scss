@@ -1,0 +1,58 @@
+@use '../../utils/mixins' as mix;
+@use '../../utils/variables' as vars;
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: vars.$color-primary; 
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+  z-index: 1000;
+   @include mix.transition;
+
+  &__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+     @include mix.transition;
+  }
+
+  &__logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: vars.$color-text;
+  }
+
+  &__links {
+    display: flex;
+    gap: 1.5rem;
+
+
+
+     flex-wrap: wrap; 
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+
+    a {
+      text-decoration: none;
+      color: vars.$color-text;
+
+      &:hover {
+        color: vars.$color-secondary; 
+      }
+    }
+  }
+
+ &--small {
+  .header__nav {
+    padding: 0.5rem 2rem;
+  }
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+}

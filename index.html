@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadian Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./main.css">
+  <script>
+    window.addEventListener("scroll", function () {
+      const header = document.querySelector(".header");
+      header.classList.toggle("header--small", window.scrollY > 50);
+    });
+
+    window.addEventListener('load', () => {
+      const elements = document.querySelectorAll('.animate');
+      elements.forEach((el, index) => {
+        setTimeout(() => {
+          el.classList.add('show');
+        }, index * 300); // كل عنصر يظهر بعد 0.3 ثانية عن سابقه
+      });
+    });
+  </script>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <nav class="header__nav">
+
+      <h1 class="header__logo">Eng Nadian shaikh_ibrahem</h1>
+
+      <ul class="header__links">
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Resume</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- =========== MAIN ============== -->
+  <main>
+
+    <!-- Intro Banner -->
+    <section class="intro ">
+      <div class="intro__wrapper container">
+        <div class="intro__img">
+         <img src="./img/profile.jpg" alt="Profile image of Nadian">
+        </div>
+
+
+        <div class="intro__content">
+          <h1 class="intro__title">Nadian's Web Development Portfolio</h1>
+
+          <p class="intro__text ">
+            I'm a Computer Engineering student passionate about frontend development,
+            building responsive and user-friendly websites.
+          </p>
+
+          <div class="intro__buttons animate">
+            <a href="#" class="btn btn--primary">View Projects</a>
+            <a href="#" class="btn btn--secondary">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects container">
+      <div class="container">
+        <h2>Latest Projects</h2>
+
+        <div class="project-list">
+          <div class="project-item">
+            <img src="img/project1.jpg" alt="Project 1">
+            
+            <p>Animal Trading Cards! </p>
+          </div>
+          <div class="project-item">
+            <img src="img/project2.jpg" alt="Project 2">
+           
+            <p>Fresh  Fruit Store Online</p>
+             <p> A clean and interactive website for a fruit store, showcasing products with a user-friendly layout and
+              smooth browsing experience.
+            </p>
+          </div>
+          <div class="project-item">
+            <img src="img/project3.jpg" alt="Project 3">
+           
+            <p> Blush&Gold Jewelry  </p>
+           <h3>-</h3>
+           
+              <p> modern two-page website designed for a jewelry brand, showcasing products and building a strong
+              professional online presence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>Connect with me:</p>
+    <p>
+      <a href="https://www.linkedin.com/in/nadian-shaikh-ibrahem-14b6b937a" target="_blank" rel="noopener">LinkedIn</a>
+      |
+      <a href="https://github.com/nadian-shaikh-ibrahim" target="_blank" rel="noopener">GitHub</a> |
+      <a href="nadbj05@gmail.com" target="_blank">Email Me</a>
+    </p>
+    <p>&copy; 2026 Nadian. All rights reserved.</p>
+  </footer>
+  <script>
+  const header = document.querySelector('.header');
+  
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      header.classList.add('header--small');
+    } else {
+      header.classList.remove('header--small');
+    }
+  });
+</script>
+</body>
+
+</html>
